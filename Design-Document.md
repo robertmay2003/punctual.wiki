@@ -51,6 +51,7 @@ I will need to use the Google Maps SDK for iOS to embed maps in the app. I will 
 - Build alarm creation
 - Build alarm display
 - Build functionality for at least one alarm type
+- Implement notifications
 - Store alarms on device
 ​
 ## Week 5 - Finish Features
@@ -58,7 +59,6 @@ I will need to use the Google Maps SDK for iOS to embed maps in the app. I will 
 - Finish alarm functionality if not already complete
 - Add text and instructions where needed
 - Improve alarm display
-- Implement notifications
 - Look into implementing music playing from app when it is in the background
 ​
 ## Week 6 - Polish
