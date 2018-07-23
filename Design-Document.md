@@ -1,8 +1,8 @@
-# Map Alert (name in progress)
-Map Alert is an alarm app that understands the importance of location. There are multiple ways location can be important for an alarm, such as an alarm alerting you when you have to leave to arrive somewhere on time, or letting you know how long you have to get ready before you leave. Map Alert has these features built in, and allows you to customize each alarm.
+# Punctual (name in progress)
+Punctual is an alarm app that understands the importance of location. There are multiple ways location can be important for an alarm, such as an alarm alerting you when you have to leave to arrive somewhere on time, or letting you know how long you have to get ready before you leave. Punctual has these features built in, and allows you to customize each alarm.
 ​
 ## Audience
-Anyone who needs to get places on time can benefit from this app. This includes just about everyone: students, workers, parents, etc. Basic alarm clocks are flawed in their ability to help you wake up for work or get ready for a meeting. Setting an alarm clock will alert you at a specific time, but knowing that specific time is an impossible task. You might know when you need to be somewhere, but you can't know how long it will take you to get there and how long it will take you to get ready in advance. Map Alert can help with that. Rather than just alert you at a preset time, Map Alert understands how long it will take you to get somewhere, and alerts you when you have to leave or start preparing to in order for you to arrive at your destination on time. More options for map based alarms are built in and easy to access. For alarms to help you get places, Map Alert is  
+Anyone who needs to get places on time can benefit from this app. This includes just about everyone: students, workers, parents, etc. Basic alarm clocks are flawed in their ability to help you wake up for work or get ready for a meeting. Setting an alarm clock will alert you at a specific time, but knowing that specific time is an impossible task. You might know when you need to be somewhere, but you can't know how long it will take you to get there and how long it will take you to get ready in advance. Punctual can help with that. Rather than just alert you at a preset time, Punctual understands how long it will take you to get somewhere, and alerts you when you have to leave or start preparing to in order for you to arrive at your destination on time. More options for map based alarms are built in and easy to access. For alarms to help you get places, Punctual is  
 ​
 ## Experience
 A user opens the app when need an alarm to remind them to be somewhere, and they select the best alarm type for their situation and set up the location and times.
@@ -59,6 +59,7 @@ I will need to use the Google Maps SDK for iOS to embed maps in the app. I will 
 - Add text and instructions where needed
 - Improve alarm display
 - Implement notifications
+- Look into implementing music playing from app when it is in the background
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
